@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://monumental-sunburst-b3ed7c.netlify.app/sitemap.xml
